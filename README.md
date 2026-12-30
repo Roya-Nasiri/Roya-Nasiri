@@ -40,7 +40,7 @@
 
 ## 🚀 Featured Projects
 
-- [https://roya-nasiri.github.io/Persian-Project-Tailwind/]
+- [https://github.com/Roya-Nasiri?tab=repositories/]
 
 <p>
 <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roya-Nasiri&layout=compact&theme=tokyonight" />
